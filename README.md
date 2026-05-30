@@ -20,7 +20,7 @@ Salida:
 - `+` suma
 - `-` resta
 - `*` multiplicación
-- `/` divición
+- `/` división
 
 ## Ejecutar las pruebas
 
