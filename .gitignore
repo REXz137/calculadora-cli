@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editores
+.vscode/
+.idea/
+
+# Ajustes locales de Claude Code
+.claude/settings.local.json
